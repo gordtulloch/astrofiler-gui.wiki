@@ -37,3 +37,4 @@ AstroFiler is a powerful Python application designed for astronomers and astroph
 - **Session Export**: Export Lights and Calibration files ready for SIRIL processing
 
 
+
