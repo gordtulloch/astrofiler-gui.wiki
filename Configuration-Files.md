@@ -1,13 +1,13 @@
-## 🔧 Configuration Files
+# 🔧 Configuration Files
 
-### `astrofiler.ini`
+## `astrofiler.ini`
 Persistent application settings including:
 - Repository directory path
 - External tool configurations
 - Window preferences
 - Last used settings
 
-### `astrofiler.db`
+## `astrofiler.db`
 SQLite database containing:
 - FITS file catalog with metadata
 - SHA-256 file hashes for duplicate detection
