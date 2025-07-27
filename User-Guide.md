@@ -9,7 +9,100 @@
 
 1. **Install Astrofiler**  
 
-A. **Clone the repository:**
+A. **Clon**Important Notes:**
+- This operation cannot be undone - always backup your data first
+- FITS headers are only modified when files are actually renamed on disk
+- The operation will create new directory structures as needed
+- Progress is shown for large operations and can be cancelled if needed
+
+#### 📅 **Sessions Tab**
+
+The Sessions tab provides session management functionality for organizing your FITS files into logical observing sessions and linking them with appropriate calibration frames.
+
+**Key Features:**
+- **Session Organization**: View all observing sessions grouped by object name
+- **Hierarchical Display**: Sessions organized by object with linked calibration frames shown
+- **Session Regeneration**: One-click regeneration of all session data
+- **Session Checkout**: Create symbolic links for processing in external tools like Siril
+- **Comprehensive Progress Tracking**: Real-time feedback for all operations
+
+**How to Use:**
+
+1. **View Sessions**: The Sessions tab displays a hierarchical tree view of all observing sessions:
+   - **Top Level**: Object names (e.g., "Andromeda", "M42", "Bias", "Dark", "Flat")
+   - **Session Level**: Individual observing sessions with date, telescope, and instrument
+   - **Calibration Links**: Shows linked bias, dark, and flat sessions for light sessions
+
+2. **Regenerate Sessions**: Click the "Regenerate" button to completely rebuild all session data:
+   - **Step 1**: Clears all existing session records (preserves FITS files)
+   - **Step 2**: Creates new light sessions by grouping files by object and date
+   - **Step 3**: Creates new calibration sessions for bias, dark, and flat frames
+   - **Step 4**: Links calibration sessions to appropriate light sessions
+   - **Progress Tracking**: Shows detailed progress for each step with cancellation support
+
+3. **Session Checkout**: Right-click on any session to "Check out" for external processing:
+   - Creates a directory structure compatible with Siril and other processing tools
+   - Generates symbolic links to original files (preserves originals)
+   - Creates separate folders for lights, darks, flats, and bias frames
+   - Includes all linked calibration frames for the session
+   - Generates a basic Siril processing script
+
+**What Happens During Regeneration:**
+
+**Step 1 - Clear Existing Sessions (0-25%):**
+- Removes all session records from the database
+- Clears session assignments from FITS files
+- Does NOT delete actual FITS files
+
+**Step 2 - Create Light Sessions (25-50%):**
+- Groups light frames by object name and observation date
+- Creates session records with telescope, instrument, and acquisition metadata
+- Shows progress with current file being processed
+
+**Step 3 - Create Calibration Sessions (50-75%):**
+- Groups bias, dark, and flat frames by type, equipment, and settings
+- Creates calibration session records with matching criteria
+- Processes each calibration file type separately
+
+**Step 4 - Link Sessions (75-100%):**
+- Links calibration sessions to light sessions based on equipment compatibility
+- **Bias Linking**: Matches telescope, instrument, binning, gain, and offset
+- **Dark Linking**: Adds exposure time and CCD temperature matching (±5°C tolerance)
+- **Flat Linking**: Adds filter matching for accurate color calibration
+
+**Session Checkout Features:**
+
+**Directory Structure Created:**
+```
+{ObjectName}_{Date}/
+├── lights/          # Light frames for the session
+├── darks/           # Linked dark frames
+├── flats/           # Linked flat frames  
+├── bias/            # Linked bias frames
+├── process/         # Working directory for processing
+└── process.ssf      # Generated Siril script
+```
+
+**Generated Siril Script:**
+- Automatic conversion commands for all frame types
+- Calibration frame stacking with appropriate rejection
+- Light frame calibration using master calibration frames
+- Registration and stacking workflow for final image
+
+**Benefits:**
+- **Non-Destructive**: Original files remain untouched via symbolic links
+- **Tool Compatibility**: Works with Siril, PixInsight, and other processing software
+- **Complete Workflow**: Includes all necessary calibration frames automatically
+- **Ready to Process**: Directory structure and script ready for immediate use
+
+**Important Notes:**
+- Session regeneration can be cancelled at any time during processing
+- The checkout feature creates symbolic links (may require admin rights on Windows)
+- Progress is shown for all operations with detailed status information
+- Session data is cached for improved performance - regeneration clears this cache
+- All operations preserve original FITS files and only modify session groupings
+
+#### 🔄 **Duplicates Tab**epository:**
    ```bash
    git clone https://github.com/gordtulloch/astrofiler-gui
    cd astrofiler-gui

@@ -57,6 +57,26 @@
 - **Dark Linking**: Adds exposure time and CCD temperature (±5°C tolerance) matching
 - **Flat Linking**: Adds filter matching for color-specific calibration
 
+**Session Regeneration Workflow**:
+The Sessions tab provides a consolidated "Regenerate" button that performs a complete session rebuild:
+
+1. **Clear Phase**: Removes all existing session records and assignments from database
+2. **Light Session Creation**: Groups light frames using `createLightSessions()` 
+3. **Calibration Session Creation**: Groups calibration frames using `createCalibrationSessions()`
+4. **Session Linking**: Links calibrations to lights using `linkSessions()`
+
+**Progress Tracking Implementation**:
+- **Multi-Phase Progress**: Overall progress dialog spans all four regeneration phases
+- **Per-Phase Progress**: Individual progress callbacks for each operation type
+- **Cancellation Support**: User can interrupt at any point with proper cleanup
+- **Real-Time Updates**: Shows current file/session being processed with estimated completion
+
+**Session Checkout System**:
+- **Symbolic Link Creation**: Platform-aware linking (symlinks on Unix, junction points on Windows)
+- **Directory Structure**: Creates Siril-compatible folder layout with lights/darks/flats/bias
+- **Script Generation**: Automatically creates processing scripts for common workflows
+- **Non-Destructive**: Original files remain untouched and in original locations
+
 ## Error Handling and Logging
 
 ### Comprehensive Error Management

@@ -50,5 +50,11 @@ AstroFiler is a powerful Python application designed for astronomers and astroph
 - **Sophisticated Calibration Matching**: Matches calibration frames based on telescope, instrument, binning, gain, offset, exposure, temperature, and filter
 - **Temperature Tolerance**: Dark frame matching includes ±5°C CCD temperature tolerance
 
+### Streamlined Session Management
+- **One-Click Regeneration**: Consolidated "Regenerate" button performs complete session rebuild
+- **Multi-Phase Progress**: Real-time progress tracking across all session operations
+- **Session Checkout**: Export sessions to external processing tools with symbolic links and ready-to-use scripts
+- **Non-Destructive Operations**: All session management preserves original files
+
 
 
