@@ -18,6 +18,7 @@ AstroFiler is a powerful Python application designed for astronomers and astroph
 - **Repository Scanning**: Recursively scan directories for FITS files, rename to a descriptive name, and move into a centralized repository
 - **Batch Processing**: Process multiple files with progress tracking
 - **File Organization**: Automatically organize files based on metadata
+- **Object Merging**: Merge and rename objects across the repository with automatic file and header updates
 - **Duplicate Detection**: SHA-256 hash-based duplicate file identification
 - **Duplicate Management**: Safely remove duplicate files while preserving one copy
 - **Command Line Utilities**: Critical functions exposed as command line utilities to facilitate use of scripts and crontab
@@ -35,6 +36,19 @@ AstroFiler is a powerful Python application designed for astronomers and astroph
 - **Session Operations**: Create, update, and clear session groupings
 - **Session Linking**: Automatically link calibration sessions to light sessions
 - **Session Export**: Export Lights and Calibration files ready for SIRIL processing
+
+## 🆕 Recent Updates
+
+### Enhanced Merge/Rename Functionality
+- **FITS Header Updates**: When files are renamed, OBJECT headers are automatically updated to match
+- **Directory Structure Management**: Files are moved to correct directory hierarchy based on new object names
+- **Comprehensive Error Handling**: Detailed logging and error reporting for all merge operations
+- **Audit Trail**: FITS headers include comments documenting changes made by Astrofiler
+
+### Advanced Session Matching
+- **Session-Level Metadata**: Enhanced database schema with equipment and acquisition settings
+- **Sophisticated Calibration Matching**: Matches calibration frames based on telescope, instrument, binning, gain, offset, exposure, temperature, and filter
+- **Temperature Tolerance**: Dark frame matching includes ±5°C CCD temperature tolerance
 
 
 

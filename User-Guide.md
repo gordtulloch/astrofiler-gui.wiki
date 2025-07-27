@@ -93,9 +93,59 @@ The application features a tabbed interface with six main sections:
 - **Progress Tracking**: Real-time progress with cancellation support
 - **Session Details**: View session IDs, objects, dates, and master calibration assignments
 
-#### �🔄 **Merge/Rename Tab**
-- **Session Merging**: Combine related image sessions or rename all sessions of a particular object
-- **File Renaming**: Option to update filenames on disk (default: enabled)
+#### 🔄 **Merge/Rename Tab**
+
+The Merge/Rename tab allows you to merge object names in your repository, combining related image sessions or correcting object naming inconsistencies.
+
+**Key Features:**
+- **Object Merging**: Combine all files and sessions with one object name into another
+- **Database Updates**: Updates all database records with the new object name
+- **File Renaming**: Optionally rename and move files on disk to match the new object name
+- **FITS Header Updates**: When files are renamed, automatically updates the OBJECT header in FITS files
+- **Directory Structure Management**: Moves files to correct directory structure based on new object name
+- **Comprehensive Logging**: Detailed operation tracking and error reporting
+
+**How to Use:**
+
+1. **Enter Object Names**: 
+   - **From**: Current object name in the database
+   - **To**: New object name to merge into
+
+2. **Choose File Handling**:
+   - **Change filenames (checked)**: Renames files on disk and updates FITS headers
+   - **Change filenames (unchecked)**: Only updates database records
+
+3. **Execute Merge**: Click "Execute Merge" to start the operation
+
+**What Happens During Merge:**
+
+**Database Updates (always performed):**
+- All files with the "From" object name are updated to the "To" object name
+- All sessions with the "From" object name are updated to the "To" object name
+
+**File Operations (when "Change filenames" is enabled):**
+- Files are renamed using the new object name
+- Files are moved to the correct directory structure: `{repo}/Light/{NewObject}/{Telescope}/{Instrument}/{Date}/`
+- FITS headers are opened and the OBJECT field is updated to match the new name
+- Comments are added to FITS headers indicating the change was made via Astrofiler
+
+**Results Display:**
+- Shows number of database records updated
+- Shows number of files renamed on disk
+- Shows number of files moved to new directory structure
+- Shows number of FITS headers updated
+- Lists any errors encountered during the operation
+
+**Example Use Cases:**
+- Correcting typos in object names (e.g., "M31" → "Andromeda")
+- Standardizing object naming (e.g., "NGC 7635" → "BubbleNebula")
+- Combining separate sessions for the same object taken on different nights
+
+**Important Notes:**
+- This operation cannot be undone - always backup your data first
+- FITS headers are only modified when files are actually renamed on disk
+- The operation will create new directory structures as needed
+- Progress is shown for large operations and can be cancelled if needed
 
 #### � **Duplicates Tab**
 - **Duplicate Detection**: Automatically identify files with identical content
