@@ -23,7 +23,6 @@
 **registerFitsImage()**: Core function that processes individual FITS files
 - Validates FITS file format and essential headers
 - Corrects WCS information when needed
-- Standardizes object names (removes spaces and underscores)
 - Generates standardized filenames based on metadata
 - Creates appropriate directory structures
 - Calculates SHA-256 hashes for duplicate detection
@@ -36,8 +35,6 @@
 
 **Header Updates During File Processing**:
 - **WCS Correction**: Adds CD matrix values when only CDELT/CROTA values are present
-- **Object Name Standardization**: Removes spaces and special characters from OBJECT header
-- **Audit Trail**: Adds comments indicating modifications made by Astrofiler
 
 **Header Updates During Merge Operations**:
 - **Object Name Updates**: When files are renamed, the OBJECT header is updated to match
