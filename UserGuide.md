@@ -70,18 +70,22 @@ The Images tab is your primary interface for managing FITS files.
 - Extracts metadata from FITS headers
 - Renames files to descriptive format (names in CAPs FITS header fields)
 
+    ```bash
     OBJECT-TELESCOP-INSTRUME-FILTER-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
     Flat-TELESCOP-INSTRUME-FILTER-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
     Dark-TELESCOP-INSTRUME-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
     Bias-TELESCOP-INSTRUME-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
+    ```
 
 - Moves organized files to your repository
 
     Folder names:
+    ```bash
     Light/OBJECT/TELESCOP/INSTRUME/DATE
     Calibrate/Dark/TELESCOP/INSTRUME/EXPTIME/DATE
     Calibrate/Flat/TELESCOP/INSTRUME/FILTER/DATE
     Calibrate/Bias/TELESCOP/INSTRUME/DATE
+    ```
 
 - Creates database entries with full metadata
 - **Warning**: This process modifies file locations - test with sample data first
