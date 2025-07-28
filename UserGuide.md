@@ -92,7 +92,7 @@ The Images tab is your primary interface for managing FITS files.
 
 #### Sync Repo
 - Scans existing repository for new or changed files
-- Updates database without moving files
+- Updates database without moving or renaming files
 - Faster than Load Repo for existing repositories
 - Safe for production data
 
@@ -133,7 +133,7 @@ Sessions automatically group related light and calibration frames from the same 
 
 ### Session Functions
 
-#### Regenerate
+#### Regenerate Button
 Performs a complete session rebuild:
 1. Clears existing sessions
 2. Creates light sessions (groups light frames)
