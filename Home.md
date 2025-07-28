@@ -1,4 +1,4 @@
-![Astrofile icon](/astrofiler.ico) 
+![Astrofile icon](/astrofiler.png) 
 
 # AstroFiler
 
