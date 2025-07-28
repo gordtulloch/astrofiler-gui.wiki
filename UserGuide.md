@@ -26,6 +26,39 @@ Before using AstroFiler, configure the basic settings in the **Config** tab:
 
 ---
 
+## 📊 Stats Tab - Repository Analysis
+
+The Stats tab provides comprehensive analysis of your imaging repository.
+
+### Statistics Displayed
+
+#### Recent Activity
+- **Last 10 Objects Observed**: Most recently imaged targets
+- **Observation dates**: When you last worked on each object
+
+#### Top Targets
+- **Top 10 Objects by Integration Time**: Your most imaged subjects
+- **Total exposure times**: Hours invested per target
+- **Ranking system**: See your imaging priorities
+
+#### Summary Statistics
+- **Total Files**: Count of all FITS files
+- **Total Objects**: Number of unique targets
+- **Total Sessions**: Observation sessions detected
+- **File Type Breakdown**: Lights, darks, bias, flats distribution
+
+#### Filter Analysis
+- **Visual Chart**: Pie chart of imaging time by filter
+- **Filter Distribution**: See which filters you use most
+- **Integration Totals**: Hours per filter type
+
+### Cache Management
+- Statistics are cached for performance
+- **Refresh Stats** button forces recalculation
+- Cache status displayed for transparency
+
+---
+
 ## 📁 Images Tab - File Management
 
 The Images tab is your primary interface for managing FITS files.
@@ -35,8 +68,21 @@ The Images tab is your primary interface for managing FITS files.
 #### Load Repo
 - Scans your source directory for FITS files
 - Extracts metadata from FITS headers
-- Renames files to descriptive format: `Object_Type_Date_Time_Filter_Exposure.fits`
+- Renames files to descriptive format (names in CAPs FITS header fields)
+
+    OBJECT-TELESCOP-INSTRUME-FILTER-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
+    Flat-TELESCOP-INSTRUME-FILTER-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
+    Dark-TELESCOP-INSTRUME-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
+    Bias-TELESCOP-INSTRUME-EXPTIMEs-XBINNINGxYBINNING-tCCD-TEMP.fits
+
 - Moves organized files to your repository
+
+    Folder names:
+    Light/OBJECT/TELESCOP/INSTRUME/DATE
+    Calibrate/Dark/TELESCOP/INSTRUME/EXPTIME/DATE
+    Calibrate/Flat/TELESCOP/INSTRUME/FILTER/DATE
+    Calibrate/Bias/TELESCOP/INSTRUME/DATE
+
 - Creates database entries with full metadata
 - **Warning**: This process modifies file locations - test with sample data first
 
@@ -117,7 +163,6 @@ Right-click on any session to **Check out**:
 - Non-destructive - original files remain untouched
 
 ---
-
 ## 🔄 Merge Tab - Object Management
 
 The Merge tab allows you to rename and consolidate object names across your repository.
@@ -145,39 +190,6 @@ The Merge tab allows you to rename and consolidate object names across your repo
 - Fix typos in object names
 - Standardize naming conventions
 - Merge accidentally split observations
-
----
-
-## 📊 Stats Tab - Repository Analysis
-
-The Stats tab provides comprehensive analysis of your imaging repository.
-
-### Statistics Displayed
-
-#### Recent Activity
-- **Last 10 Objects Observed**: Most recently imaged targets
-- **Observation dates**: When you last worked on each object
-
-#### Top Targets
-- **Top 10 Objects by Integration Time**: Your most imaged subjects
-- **Total exposure times**: Hours invested per target
-- **Ranking system**: See your imaging priorities
-
-#### Summary Statistics
-- **Total Files**: Count of all FITS files
-- **Total Objects**: Number of unique targets
-- **Total Sessions**: Observation sessions detected
-- **File Type Breakdown**: Lights, darks, bias, flats distribution
-
-#### Filter Analysis
-- **Visual Chart**: Pie chart of imaging time by filter
-- **Filter Distribution**: See which filters you use most
-- **Integration Totals**: Hours per filter type
-
-### Cache Management
-- Statistics are cached for performance
-- **Refresh Stats** button forces recalculation
-- Cache status displayed for transparency
 
 ---
 
