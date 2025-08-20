@@ -8,7 +8,7 @@ A new "Mapping" feature has been successfully implemented in the Astrofiler GUI 
 ### 1. Database Schema
 - **New Table**: `Mapping` table created with the following fields:
   - `id`: Auto-incrementing primary key
-  - `card`: Header field name (TELESCOP, INSTRUME, OBSERVER, NOTES)
+  - `card`: Header field name (TELESCOP, INSTRUME, OBSERVER, NOTES, FILTER)
   - `current`: Current value in the database (can be blank for default mappings)
   - `replace`: Replacement value (can be blank)
   - `is_default`: Boolean flag for default mappings
