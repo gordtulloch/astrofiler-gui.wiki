@@ -33,7 +33,7 @@ A new "Mapping" feature has been successfully implemented in the Astrofiler GUI 
 1. **Add Button**: At the top to add new mapping rows
 2. **Scrollable Area**: For unlimited mapping entries with scroll bar support
 3. **Mapping Row Fields**:
-   - **Card Dropdown**: TELESCOP, INSTRUME, OBSERVER, NOTES
+   - **Card Dropdown**: TELESCOP, INSTRUME, OBSERVER, NOTES, FILTER
    - **Current Dropdown**: Dynamically populated with existing database values (editable)
    - **Replace Text Field**: Free text input for replacement value
    - **Default Checkbox**: Mark as default mapping
