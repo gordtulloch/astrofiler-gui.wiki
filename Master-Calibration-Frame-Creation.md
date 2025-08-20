@@ -1,5 +1,3 @@
-# Master Calibration Frame Creation
-
 AstroFiler can automatically create master calibration frames (bias, dark, and flat) using Siril CLI integration.
 
 ## Prerequisites
