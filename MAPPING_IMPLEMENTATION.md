@@ -51,8 +51,9 @@ A new "Mapping" feature has been successfully implemented in the Astrofiler GUI 
 - Values are queried from the appropriate database fields:
   - TELESCOP → `fitsFileTelescop`
   - INSTRUME → `fitsFileInstrument`
-  - OBSERVER → Not currently tracked in database (empty list)
-  - NOTES → Not currently tracked in database (empty list)
+  - OBSERVER → Set the default or replace values
+  - NOTES → Set the default or replace values
+  - FILTER → Replace filter names (e.g. G for GREEN, R for RED, etc.)
 - Always includes blank option for default mappings
 
 #### Mapping Application
