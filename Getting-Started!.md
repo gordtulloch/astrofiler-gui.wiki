@@ -15,7 +15,7 @@ Main features are as follows:
 To Get Started:
 
 1. Download and install Astrofiler on your Windows PC, Mac, or Linux PC as per the instructions on the Github page
-2. Tools / Configuration to set your Source Path and Repository Path. You can give Astrofiler permission to Save Modified Headers so if the FITS headers need to be updated it will do so. Also set your external FITS viewer here (I use ASIFitsView from ASIStudio, works great!) Remember to Save Settings!
+2. *VERY IMPORTANT* Tools / Configuration to set your Source Path and Repository Path. You can give Astrofiler permission to Save Modified Headers so if the FITS headers need to be updated it will do so. Also set your external FITS viewer here (I use ASIFitsView from ASIStudio, works great!) Remember to Save Settings!
 3. If you want to do any mappings go to Images / Field Mappings to set FITS header defaults. Remember to click on Update FITS Headers on disk or the next time you Sync your repo the changes will be undone!
 4. Go to Images / Load from Incoming to load all of the FITS files that can be found. View / Images to see them.
 5. Go to Tools / Sessions to build the sessions from your data using the Regenerate button. You can do this anytime and it'll rebuild the sessions from scratch, if you've loaded new data or changed something manually
