@@ -1,4 +1,4 @@
-![Astrofile icon](/astrofiler.ico) 
+![Astrofile icon](https://github.com/gordtulloch/astrofiler-gui/raw/main/astrofiler.ico) 
 
 # AstroFiler
 
