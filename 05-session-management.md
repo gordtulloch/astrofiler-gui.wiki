@@ -37,9 +37,7 @@ Right-click a light session to access operations such as:
 
 Some actions appear only when they are applicable (for example, master-related actions for calibration sessions).
 
-## Auto-Calibration
-
-The **Auto-Calibration** button runs analysis and can create master frames and calibrate sessions using Siril integration.
+NOTE: Due to the length of time auto-calibration operations take, they are only available from the Command Line interface.
 
 Reference materials:
 
