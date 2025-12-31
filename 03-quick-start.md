@@ -92,10 +92,10 @@ Click **Save Settings**.
 
 Go to **Images**.
 
-- **Load New**: imports from Source Path, extracts FITS metadata, renames files, and moves them into the Repository.
+- **Load New**: imports from Source Path, extracts FITS metadata, renames files, and moves them into the Repository. Note that using incoming paths like D:\ is fine and will import all FITS files on D: only. This is a great way to scan for FITS files on disks!
 - **Regenerate**: re-scans the Repository and rebuilds the database catalog (does not move files).
 
-Tip: If you already have a repository-like folder structure, start with **Regenerate**.
+Tip: If you already have a repository folder structure created by Astrofiler, start with **Regenerate**.
 
 ## 3) Verify in Images
 
