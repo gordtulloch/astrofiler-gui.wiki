@@ -62,5 +62,5 @@ AstroFiler can move/rename files and can also modify FITS headers (depending on 
 
 ## Where to Go Next
 
-- If you are new to FITS metadata, read [Chapter 2](02-fits-files-primer.md).
-- If you want to get running quickly, jump to [Chapter 3](03-quick-start.md).
+- If you are new to FITS metadata, read [Chapter 2](https://github.com/gordtulloch/astrofiler-gui/wiki/02-fits-files-primer).
+- If you want to get running quickly, jump to [Chapter 3](https://github.com/gordtulloch/astrofiler-gui/wiki/03-quick-start).
