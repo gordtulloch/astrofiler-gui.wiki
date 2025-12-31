@@ -1,0 +1,1 @@
+[Return to wiki](https://github.com/gordtulloch/astrofiler-gui/wiki)
