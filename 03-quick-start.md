@@ -29,10 +29,6 @@ Once you have done that please see platform specific instructions below.
 install\install.bat
 ```
 
-**Option 3: SETUP.exe (Release builds)**
-
-If you downloaded a packaged release, decompress `SETUP.ZIP` and run `SETUP.EXE`.
-
 ### Linux
 
 ```bash
