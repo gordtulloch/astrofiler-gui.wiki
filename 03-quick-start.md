@@ -4,7 +4,7 @@ This chapter walks through a typical “first successful run” using the GUI.
 
 ## Before You Start: Installation
 
-AstroFiler is a Python application. The recommended approach is to use the platform install scripts in the `install/` folder, which set up Python (if needed), create a virtual environment, install dependencies from `requirements.txt`, and create launchers.  NOTE: Windows users can use the SETUP.EXE program to do this - click [text](https://github.com/gordtulloch/astrofiler-gui/releases/download/V1.2.0/setup.zip) to download. Unzip the file and run SETUP.EXE. 
+AstroFiler is a Python application. The recommended approach is to use the platform install scripts in the `install/` folder, which set up Python (if needed), create a virtual environment, install dependencies from `requirements.txt`, and create launchers.  NOTE: Windows users can use the SETUP.EXE program to do this - click [here](https://github.com/gordtulloch/astrofiler-gui/releases/download/V1.2.0/setup.zip) to download. Unzip the file and run SETUP.EXE. 
 
 For all other platforms you must install git (see [www.git.org](https://git-scm.com/)) and from a command line run the following to copy the Python code to your computer:
 
