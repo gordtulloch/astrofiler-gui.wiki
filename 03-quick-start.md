@@ -13,7 +13,7 @@ For all other platforms you must install git (see [www.git.org](https://git-scm.
 git clone https://www.git.com/gordtulloch/astrofiler-gui.git
 ```
 
-Then change into the install directory for example:
+Then change into the install directory:
 ```
 cd astrofiler-gui 
 ```
