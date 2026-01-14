@@ -10,7 +10,11 @@ For all other platforms you must install git (see [www.git.org](https://git-scm.
 
 
 ```bash
-git clone https://www.git.com/gordtulloch/astrofiler.git
+git clone https://www.git.com/gordtulloch/astrofiler-gui.git
+```
+
+Then change into the install directory for example:
+```
 cd astrofiler-gui 
 ```
 
