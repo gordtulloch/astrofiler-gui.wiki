@@ -10,7 +10,7 @@ For all other platforms you must install git (see [www.git.org](https://git-scm.
 
 
 ```git clone https://www.git.com/gordtulloch/astrofiler.git
-cd astrofiler-gui```
+cd astrofiler-gui ```
 
 Once you have done that please see platform specific instructions below.
 
