@@ -214,7 +214,6 @@ chmod +x install/install_macos.sh && ./install/install_macos.sh
 - Checks for Python 3.8+ (installs if needed)
 - Creates virtual environment
 - Installs all dependencies
-- **Automatically downloads and installs pysiril** from GitLab CI/CD artifacts
 - Creates desktop shortcuts and application menu entries
 - Sets up automatic update checking from GitHub
 
