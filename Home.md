@@ -10,7 +10,7 @@
 
 AstroFiler is a powerful application designed for astronomers and astrophotographers to efficiently manage, organize, and catalog their FITS image files. With an intuitive graphical interface, it provides tools for batch processing, file organization, metadata extraction, session analysis, and direct integration with smart telescopes for seamless data acquisition. Detailed documentation is in the Github Wiki. Astrofiler is a tool to manage FITS files (currently, XISF files and other non-FITS images are coming in the next version!) using FITS header data. FITS Headers are embedded with the image when created as metadata. Astrofiler reads this information to rename the file and file it appropriately in the Repository.
 
-**Current Status**: V1.2.0 beta testing
+**Current Status**: V1.2.X
 
 See discussion thread on Cloudy Nights [here](https://www.cloudynights.com/topic/975026-astrofiler-11-astronomical-image-management-system-released/)
 
@@ -129,10 +129,6 @@ See discussion thread on Cloudy Nights [here](https://www.cloudynights.com/topic
 - **Advanced UI Indicators**: Visual status indicators showing calibration status, master frame availability, and processing state
 - **Database Integration**: Quality metrics stored in database for analysis and filtering (Migration 009)
 - **Modular Architecture**: Comprehensive refactoring with dedicated `enhanced_quality.py` module for professional-grade quality analysis
-
-### **Future Versions**
-- **XISF import**: Load XISF files, extract headers and data, save to FITS format (optional)
-- **Thumbnails/Stacks**: Use Siril to create stacked images, stretch, and create thumbnail
 
 ## 🔧 Technical Requirements
 
